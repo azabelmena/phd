@@ -19,6 +19,10 @@
 
 #set text( font: "Spectral" )
 #set heading( numbering: "1.1." )
+#show outline.entry: it => link(
+  it.element.location(),
+  it.indented( it.prefix(), it.body() )
+)
 
 #title-slide()
 
