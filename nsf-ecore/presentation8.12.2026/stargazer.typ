@@ -373,7 +373,7 @@
     ),
     config-colors(
       primary: rgb("#ea233a"),
-      primary-dark: rgb("#d40000"),
+      primary-dark: rgb("#ea233a"),
       secondary: rgb("#ffffff"),
       tertiary: rgb("#444444"),
       neutral-lightest: rgb("#ffffff"),

@@ -2,12 +2,17 @@
 #import "./stargazer.typ" : *
 
 #import "@preview/theorion:0.6.0": *
-#import cosmos.clouds: *
+#import cosmos.fancy : *
 #show: show-theorion
+
+#include( "style.typ" )
 
 #show: stargazer-theme.with(
   aspect-ratio: "4-3",
-  config-common( new-section-slide-fn: none ),
+  config-common(
+    new-section-slide-fn: none,
+    frozen-counters: ( theorem-counter, )
+  ),
   config-info(
     title: [Quantum Error-Correction using Stabalizer Codes over Small Fields],
     author: [Alec S. Zabel-Mena],
@@ -16,13 +21,6 @@
     logo: image("figures/logos/uprrp-logo.png"),
   ),
   progress-bar: false,
-)
-
-#set text( font: "Spectral" )
-#set heading( numbering: "1.1." )
-#show outline.entry: it => link(
-  it.element.location(),
-  it.indented( it.prefix(), it.body() )
 )
 
 #title-slide()
@@ -38,6 +36,8 @@
   space $V$.
 ]<definition1.1.1>
 
+#pause
+
 #theorem[
   If an $[n,k]$-linear code $scr(C)$ has minimum distance $d$, then
   it can correct at most $t$-errors, where:
@@ -45,6 +45,13 @@
     d >= 2 t+1
   $<equation1>
 ]<theorem1.1.2>
+#proof[
+  Because I said so!
+]
+
+#pause
+
+#example[I'm an example]
 
 == Algebraic Geometry Codes
 
