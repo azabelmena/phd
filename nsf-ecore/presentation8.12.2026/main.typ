@@ -3,6 +3,7 @@
 
 #import "@preview/theorion:0.6.0": *
 #import cosmos.clouds: *
+#show: show-theorion
 
 #show: stargazer-theme.with(
   aspect-ratio: "4-3",
@@ -31,6 +32,20 @@
 
 = Background
 == Coding Theory Background
+
+#definition[
+  An _$[n,k]$-linear code_ $scr(C)$ is a linear subspace of a vector
+  space $V$.
+]<definition1.1.1>
+
+#theorem[
+  If an $[n,k]$-linear code $scr(C)$ has minimum distance $d$, then
+  it can correct at most $t$-errors, where:
+  $
+    d >= 2 t+1
+  $<equation1>
+]<theorem1.1.2>
+
 == Algebraic Geometry Codes
 
 = Go-Up Codes
