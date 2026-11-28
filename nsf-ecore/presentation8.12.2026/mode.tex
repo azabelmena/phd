@@ -1,0 +1,80 @@
+\mode<presentation>{
+
+  \usetheme{CambridgeUS}
+  \usecolortheme{beaver}
+
+  \useinnertheme{rectangles}
+
+  \setbeamercolor{title}{bg=red!65!black,fg=white}
+
+  \setbeamertemplate{theorems}[numbered]
+
+  \setbeamercolor{block title}{use=example text,fg=white,bg=red!75!black}
+  \setbeamercolor{block body}{parent=normal text,use=block title
+  example,bg=red!10}
+
+  \AtBeginEnvironment{definition}{%
+    \setbeamercolor{block title}{use=example text,fg=white,bg=red!75!black}
+    \setbeamercolor{block body}{parent=normal text,use=block title
+    example,bg=red!10}
+  }
+
+  \AtBeginEnvironment{abstract}{%
+    \setbeamercolor{block title}{use=example text,fg=white,bg=red!75!black}
+    \setbeamercolor{block body}{parent=normal text,use=block title
+    example,bg=red!10}
+  }
+
+  \AtBeginEnvironment{proposition}{%
+    \setbeamercolor{block title}{use=example text,fg=white,bg=red!75!black}
+    \setbeamercolor{block body}{parent=normal text,use=block title
+    example,bg=red!10}
+  }
+
+  \AtBeginEnvironment{lemma}{%
+    \setbeamercolor{block title}{use=example text,fg=white,bg=red!75!black}
+    \setbeamercolor{block body}{parent=normal text,use=block title
+    example,bg=red!10}
+  }
+
+  \AtBeginEnvironment{theorem}{%
+    \setbeamercolor{block title}{use=example text,fg=white,bg=red!75!black}
+    \setbeamercolor{block body}{parent=normal text,use=block title
+    example,bg=red!10}
+  }
+
+  \AtBeginEnvironment{corollary}{%
+    \setbeamercolor{block title}{use=example text,fg=white,bg=red!75!black}
+    \setbeamercolor{block body}{parent=normal text,use=block title
+    example,bg=red!10}
+  }
+
+  \AtBeginEnvironment{example}{%
+    \setbeamercolor{block title}{use=example text,fg=white,bg=green!25!black}
+    \setbeamercolor{block body}{parent=normal text,use=block title
+    example,bg=green!20}
+  }
+
+  \AtBeginEnvironment{conjecture}{%
+    \setbeamercolor{block title}{use=example text,fg=white,bg=red!75!black}
+    \setbeamercolor{block body}{parent=normal text,use=block title
+    example,bg=red!10}
+  }
+
+  \setbeamercolor{itemize item}{fg=red!75!black}
+  \setbeamercolor{itemize subitem}{fg=red!75!black}
+  \setbeamercolor{enumerate item}{fg=red!75!black}
+  \setbeamercolor{enumerate subitem}{fg=red!75!black}
+  \setbeamercolor{institute in head/foot}{fg=white}
+  \setbeamercolor{author in head/foot}{fg=white}
+
+  \usepackage{caption}
+  \usepackage[labelfont={color=red!75!black,bf}]{caption}
+  \setbeamertemplate{caption}[numbered]
+
+  \setbeamertemplate{bibliography item}[text]
+  \setbeamercolor{bibliography item}{fg=red!75!black}
+
+  %\setbeamertemplate{footline}[page number] % To replace the footer line in all slides with a simple slide count uncomment this line
+  \setbeamertemplate{navigation symbols}{} % To remove the navigation symbols from the bottom of all slides uncomment this line
+}
