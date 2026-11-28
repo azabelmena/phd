@@ -1,29 +1,29 @@
 #import "@preview/touying:0.8.0": *
-#import themes.stargazer: *
+#import "./stargazer.typ" : *
 
 #import "@preview/theorion:0.6.0": *
 #import cosmos.clouds: *
 
-#import "@preview/numbly:0.1.0": numbly
-
 #show: stargazer-theme.with(
-  aspect-ratio: "16-9",
+  aspect-ratio: "4-3",
+  config-common( new-section-slide-fn: none ),
   config-info(
-    title: [Quantum Error-Correction using Stabalizer Codes over
-    Small Fields],
+    title: [Quantum Error-Correction using Stabalizer Codes over Small Fields],
     author: [Alec S. Zabel-Mena],
     date: datetime.today().display("[day] [month repr:long] [year]"),
     institution: [Universidad de Puerto Rico, Río Piedras],
-    logo: emoji.school,
+    logo: image("figures/logos/uprrp-logo.png"),
   ),
+  progress-bar: false,
 )
 
-#set heading( numbering: numbly( "{1}.", default: "1.1" ) )
+#set text( font: "Spectral" )
+#set heading( numbering: "1.1." )
 
 #title-slide()
 
-== Outline
-#components.adaptive-columns( outline( title: none, indent: 1em ) )
+== Outline <touying:hidden>
+#components.adaptive-columns(outline(title: none, indent: 1em))
 
 = Background
 == Coding Theory Background
@@ -32,5 +32,5 @@
 = Go-Up Codes
 
 = Quantum Stabalizers Codes
-== From Hermitian and Trace-Hermitian Self-Orthogonal Codes
-== From Self-Orthogonal Hyperbolic Codes
+== Hermitian and Trace-Hermitian Self-Orthogonal Codes
+== Self-Orthogonal Hyperbolic Codes
