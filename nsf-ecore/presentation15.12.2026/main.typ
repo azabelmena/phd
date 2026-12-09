@@ -41,39 +41,124 @@
 #components.adaptive-columns(outline(title: none, indent: 1em))
 
 = Motivation and Background
+
+#pause
+
+#text(size:50pt)[*1. Why quantum computers?*]
+
+#pause
+
+#text(size:50pt)[*2. Why quantum error-correction?*]
+
+#pause
+
+#text(size:50pt)[*3. What codes are good for quantum error-correction?*]
+
+#pagebreak()
+
+#text(size:50pt)[*Why quantum computers?*]
+
+- Quantum computers and general quantum computers represent the next
+  frontier in computation and scientific discovery. #pause
+
+- Quantum computing has ramifications for fields concering:
+  cryptography, _coding theory_, computability theory, etc. #pause
+  - Several cryptographic algorithms secure by classical standards
+    (RSA, ECC, `ed25519`, etc.) are broken by quantum cryptanalytic
+    methods (requiring a sufficiently capable quantum computer). #pause
+  - A sufficiently capable quantum computer has yet to be
+    built#pause, but why wait?
+
+ #pause
+
+- Several open problems with ramifications in cryptography have
+  already been "resolved" (RH, GRH, ERH, etc.) using AI, and hence
+  attention should be directed to quantum computers.
+
+#pagebreak()
+
+#text(size:50pt)[*Why quantum error-correction?*]
+
+- Classical computers and classical communications technology
+  require error-correcting codes to be able to function as intended.
+  #pause The same is true for quantum computers.
+
+- Information in classical computers is represented using bits:
+  either a `0` or a `1`.
+  - Errors introduced in communications channels can change bits, we
+    need error-correcting codes to detect and correct them.
+
+- Information in quantum computers is represented using _q-bits_: A
+  state-space represented by $braket(0)$ and $braket(1)$.
+  - Errors introduced in quantum communication channels are now more
+    complex and difficult to correct.
+
+#pagebreak()
+
+#figure(
+  caption: [q-bits represented as Quantum statespace in $CC^n$],
+  image( "figures/logos/sello.svg" )
+)<figure1>
+
+#text(size:50pt)[*What codes are good for quantum error-correction?*]
+
+- We propose some codes that can be considered for use in quantum
+  error-correction.
+
+  #pause
+
+- We briefly discuss _Go-Up_ codes, as well as certain algebraic
+  geometry codes.
+
+  #pause
+
+- We propose certain _Quantum stabalizer_ codes constructed using
+  algebraic methods as good codes for use in quantum
+  error-correction.
+
 == Some Quantum Mechanics
 == Coding Theory Background
 
 #definition[
-  An _$[n,k]$-linear code_ $scr(C)$ is a linear subspace of a vector
-  space $V$.
+  An _$[n,k]$-linear code_ $Cs$ is a $k$-dimensional linear subspace
+  of an $n$-dimensional vector space $V$.
 ]<definition1>
 
 #pause
 
-- We will take codes in $V=FF_q$, where $q=p^r$ and $p=2,3,4$.
+- We consider take codes in $V=FF_q$, where $q=p^n$ and $p=2,3$.
 
 #pause
 
 #definition[
-  We define the _hamming distance_ of two codewords $x,y in scr(C)$
+  We define the _hamming distance_ of two codewords $x,y in Cs$
   to be $ d(x,y)=|{i : x_i-y_i != 0}| $
-  We define the _minimum distance_ of $scr(C)$ to be: $d=min_(x,y in
-  com(scr(C), {0})){d(x,y)}$, and we call $scr(C)$ an
+  We define the _minimum distance_ of $Cs$ to be: $d=min_(x,y in
+  com(Cs, {0})){d(x,y)}$, and we call $Cs$ an
   _$[n,k,d]$-linear code_.
 ]<definition2>
 
 #pause
 
 #definition[
-  We calla code $scr(C)$ _$t$-error correcting_ if $d >= 2t+1$ for
+  We calla code $Cs$ _$t$-error correcting_ if $d >= 2t+1$ for
   some $t in ZZ^+$.
 ]<definition2>
 
-== Algebraic Geometry Codes
+== Codes from Algebraic Geometry
 
 = Go-Up Codes
 
-= Quantum Stabalizers Codes
+= Quantum Stabalizer Codes
 == Hermitian and Trace-Hermitian Self-Orthogonal Codes
 == Self-Orthogonal Hyperbolic Codes
+
+= Acknowlegements
+
+Alec S. Zabel-Mena's work is supported by the NSF EPSCoR grant: _RII
+E-Core: Research Infrastructure for AI-based Sustainable STEM
+Technologies in Puerto Rico_ (award no. 2539413), PI: Vidya Manian,
+Ph.D. and Co-PI: Heeralal Janwa, Ph.D.
+
+The content presented here is solely the responsibility of the
+author and does not necessarily represent the official views of NSF.
