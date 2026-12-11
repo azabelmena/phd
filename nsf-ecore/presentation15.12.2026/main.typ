@@ -89,7 +89,7 @@
     need error-correcting codes to detect and correct them.
 
 - Information in quantum computers is represented using _q-bits_: A
-  state-space represented by $braket(0)$ and $braket(1)$.
+  state-space represented by $bra(0)$ and $bra(1)$.
   - Errors introduced in quantum communication channels are now more
     complex and difficult to correct.
 
@@ -114,7 +114,7 @@
 == Some Quantum Mechanics
 
 #figure(
-  caption: [q-bits represented as Quantum statespace in $CC^n$],
+  caption: [q-bits represented as Quantum statespace in $Hc(CC)$],
   image( "figures/qbit.svg", height: 5in, width: 5in )
 )<figure1>
 

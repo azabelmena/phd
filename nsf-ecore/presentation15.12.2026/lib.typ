@@ -3,7 +3,9 @@
 #let notin = math.in.not
 #let cdot = math.dot.c
 #let inv(a) = [$#a^(-1)$]
-#let braket(a) = [$|#a chevron.r$]
+#let bra(a) = [$|#a chevron.r$]
+#let ket(a) = [$chevron.l #a|$]
+#let braket(a, b) = [$chevron.l #a|#b chevron.r$]
 
 #let cyclic(a) = [$lr(chevron.l #a chevron.r)$]
 #let inner(u,v) = [$lr(chevron.l #u, #v chevron.r)$]
