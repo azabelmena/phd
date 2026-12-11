@@ -61,7 +61,7 @@
 - Quantum computers and general quantum computers represent the next
   frontier in computation and scientific discovery. #pause
 
-- Quantum computing has ramifications for fields concering:
+- Quantum computing has consequences for fields concering:
   cryptography, _coding theory_, computability theory, etc. #pause
   - Several cryptographic algorithms secure by classical standards
     (RSA, ECC, `ed25519`, etc.) are broken by quantum cryptanalytic
@@ -95,11 +95,6 @@
 
 #pagebreak()
 
-#figure(
-  caption: [q-bits represented as Quantum statespace in $CC^n$],
-  image( "figures/logos/sello.svg" )
-)<figure1>
-
 #text(size:50pt)[*What codes are good for quantum error-correction?*]
 
 - We propose some codes that can be considered for use in quantum
@@ -117,6 +112,16 @@
   error-correction.
 
 == Some Quantum Mechanics
+
+#figure(
+  caption: [q-bits represented as Quantum statespace in $CC^n$],
+  image( "figures/qbit.svg", height: 5in, width: 5in )
+)<figure1>
+
+#pagebreak()
+
+
+
 == Coding Theory Background
 
 #definition[
