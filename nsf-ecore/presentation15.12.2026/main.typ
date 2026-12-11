@@ -88,7 +88,7 @@
   - Errors introduced in communications channels can change bits, we
     need error-correcting codes to detect and correct them.
 
-- Information in quantum computers is represented using _q-bits_: A
+- Information in quantum computers is represented using _$q$-bits_: A
   state-space represented by $bra(0)$ and $bra(1)$.
   - Errors introduced in quantum communication channels are now more
     complex and difficult to correct.
@@ -113,14 +113,23 @@
 
 == Some Quantum Mechanics
 
-#figure(
-  caption: [q-bits represented as Quantum statespace in $Hc(CC)$],
-  image( "figures/qbit.svg", height: 5in, width: 5in )
-)<figure1>
+- For $q$-bits, we work in $CC^n$, denoted $Hc(CC)$; #pause this is a
+  Hilbert Space.
+
+  #pause
+
+- The state of a particle is reperesented by the vector $bra(psi) in
+  Hc(CC)$.
+
+- If the state of a particle $bra(psi)$ is measured, the state of
+  the particle changes to $bra(omega)$ with probability $P(omega)$.
 
 #pagebreak()
 
-
+#figure(
+  caption: [$q$-bits represented as Quantum statespace in $Hc(CC)$],
+  image( "figures/qbit.svg", height: 5in, width: 5in )
+)<figure1>
 
 == Coding Theory Background
 
