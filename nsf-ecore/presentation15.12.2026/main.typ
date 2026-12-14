@@ -1,4 +1,4 @@
-#import "@preview/touying:0.8.0": *
+#import "@preview/touying:0.8.1": *
 #import "./stargazer.typ" : *
 
 #import "@preview/theorion:0.6.0": *
@@ -8,6 +8,10 @@
 #import "lib.typ": *
 
 #include( "style.typ" )
+
+#set-inherited-levels(0)
+#set-theorion-numbering("1.")
+#set text( size: 10pt, font: "Spectral" )
 
 #show outline.entry: it => link(
   it.element.location(),
@@ -23,7 +27,7 @@
   aspect-ratio: "4-3",
   config-common(
     new-section-slide-fn: none,
-    frozen-counters: ( theorem-counter, )
+    frozen-counters: (theorem-counter,)
   ),
   config-info(
     title: [Quantum Error-Correction using Stabalizer Codes over Small Fields],
@@ -44,15 +48,12 @@
 
 #pause
 
-#text(size:50pt)[*1. Why quantum computers?*]
+#text(size:50pt)[*1. Why quantum computers?*] #pause
 
-#pause
+#text(size:50pt)[*2. Why quantum error-correction?*] #pause
 
-#text(size:50pt)[*2. Why quantum error-correction?*]
-
-#pause
-
-#text(size:50pt)[*3. What codes are good for quantum error-correction?*]
+#text(size:50pt)[*3. What codes are good for quantum
+error-correction?*]
 
 #pagebreak()
 
@@ -62,14 +63,12 @@
   frontier in computation and scientific discovery. #pause
 
 - Quantum computing has consequences for fields concering:
-  cryptography, _coding theory_, computability theory, etc. #pause
+  cryptography, _coding theory_, computability theory, etc.
   - Several cryptographic algorithms secure by classical standards
     (RSA, ECC, `ed25519`, etc.) are broken by quantum cryptanalytic
-    methods (requiring a sufficiently capable quantum computer). #pause
+    methods (requiring a sufficiently capable quantum computer).
   - A sufficiently capable quantum computer has yet to be
-    built#pause, but why wait?
-
- #pause
+    built, but why wait? #pause
 
 - Several open problems with ramifications in cryptography have
   already been "resolved" (RH, GRH, ERH, etc.) using AI, and hence
@@ -81,15 +80,15 @@
 
 - Classical computers and classical communications technology
   require error-correcting codes to be able to function as intended.
-  #pause The same is true for quantum computers. #pause
+  The same is true for quantum computers. #pause
 
 - Information in classical computers is represented using bits:
-  either a `0` or a `1`. #pause
+  either a `0` or a `1`.
   - Errors introduced in communications channels can change bits, we
     need error-correcting codes to detect and correct them. #pause
 
 - Information in quantum computers is represented using _$q$-bits_: A
-  state-space represented by $bra(0)$ and $bra(1)$. #pause
+  state-space represented by $bra(0)$ and $bra(1)$.
   - Errors introduced in quantum communication channels are now more
     complex and difficult to correct.
 
@@ -97,24 +96,19 @@
 
 #text(size:50pt)[*What codes are good for quantum error-correction?*] #pause
 
-- We propose _Quantum stabalizer_ codes constructed built on
+- _Quantum stabalizer_ codes built on
   algebraic geometry codes as good codes for use in quantum
-  error-correction. #pause Among these codes we propose: #pause
-  - Hermitian and Trace-Hermitian Self Orthogonal codes. #pause
+  error-correction. We propose:
+  - Hermitian and Trace-Hermitian Self Orthogonal codes.
   - Self Orthogonal Hyperbolic Codes.
 
 = Background
 == Some Quantum Mechanics
 
-- For $q$-bits, we work in $CC^n$; #pause this is a
-  Hilbert Space.
-
-  #pause
+- For $q$-bits, we work in the Hilbert space $CC^n$.
 
 - The state of a particle is reperesented by the vector $bra(psi) in
   CC^n$.
-
-  #pause
 
 - If the state of a particle $bra(psi)$ is measured, the state of
   the particle changes to $bra(omega)$ with probability $P(omega)$.
@@ -133,11 +127,9 @@
   of an $n$-dimensional vector space $V$.
 ]<definition1>
 
-#pause
-
 - We consider take codes in $V=FF_q$, where $q=p^n$ and $p=2,3$.
 
-#pause
+
 
 #definition[
   We define the _hamming distance_ of two codewords $x,y in Cs$
@@ -147,12 +139,29 @@
   _$[n,k,d]$-linear code_.
 ]<definition2>
 
-#pause
+#pagebreak()
 
 #definition[
-  We calla code $Cs$ _$t$-error correcting_ if $d >= 2t+1$ for
+  A code $Cs$ is called _$t$-error correcting_ if $d >= 2t+1$ for
   some $t in ZZ^+$.
 ]<definition3>
+
+
+
+#definition[
+  The _dual_ of an $[n,k]$-code $Cs$ is defined to be:
+  $ Cs^perp = {y in FF_q^n : inner(x,y)=0 " for all " x in Cs} $
+  where $inner(dot, dot)$ is an inner product on $FF_q^n$.
+]<definition4>
+
+#pause
+
+- The usual dual code is taken under the Euclidean inner product:
+  $ inner(x,y)=sum_(i)x_i y_i $ #pause
+- We an define different types of duals of codes under different
+  inner products. The dual of a code is important for the
+  concept of "self-orthogonality" of a code
+  @janwa-piñero-arrieta2022.
 
 #pagebreak()
 
@@ -160,28 +169,27 @@
 
 #definition[Janwa, Piñero, & Arrieta @janwa-piñero-arrieta2022][
   A _$q$-ary quantum code_ $Q$ of _length_ $n$ is a $q^k$-dimensional
-  subspace of $C^(q^n)$.
-]<definition3>
+  subspace of $CC^(q^n)$.
+]<definition5>
 
-For $a,b in FF_q$, define the following unitary operators on $CC^q$: #pause
-- $U_(a)bra(x)=bra(x+a)$. #pause
-- $V_(b)bra(x)=w^tr(b x)bra(x)$, where $w in FF_q$ is a primitive element. #pause
-- $E_(a b)bra(x)=U_(a)V_(b)bra(x)=w^tr(b x)bra(x+a)$. #pause
+For $a,b in FF_q$, define the following unitary operators on $CC^q$:
+- $U_(a)bra(x)=bra(x+a)$.
+- $V_(b)bra(x)=w^tr(b x)bra(x)$, where $w in FF_q$ is a primitive element.
+- $E_(a b)bra(x)=U_(a)V_(b)bra(x)=w^tr(b x)bra(x+a)$.
 
 Letting $a=(a_1, ..., a_n) in FF_q^n$, and writing $U_a=U_(a_1)
-otimes ... otimes U_(a_n)$, the set: $ BB_n(q) = {E_(a b)=U_(a)V(b)
-: a,b in FF_q^n} $ is a good error-basis for $CC^(q^n)$.
+otimes ... otimes U_(a_n)$, the set:
+$ BB_(n)(q) = {E_(a b)=U_(a)V(b): a,b in FF_q^n} $
+is a good error-basis for $CC^(q^n)$.
 
 #pagebreak()
 
-#definition[
+#definition[Janwa, Piñero, & Arrieta @janwa-piñero-arrieta2022][
   We define the _error-group_ associated with nice error-basis
-  $BB_n(q)$ to be the group: $ xi_n={w^(r)E_(a b) : a,b in FF_q^n, r
-  in FF_p} $
-]<definition>
-
-- The error-group associated with $BB_n(q)$ is a finite group of
-  order $p q^(2n)$.
+  $BB_(n)(q)$ to be the finite group:
+  $ xi_n={w^(r)E_(a b) : a,b in FF_q^n, r in FF_p} $
+  of size $p q^(2n)$
+]<definition6>
 
 #definition[Janwa, Piñero, & Arrieta @janwa-piñero-arrieta2022][
   Let $SS <= xi_n$ a subgroup of the error-group. We define the
@@ -190,44 +198,41 @@ otimes ... otimes U_(a_n)$, the set: $ BB_n(q) = {E_(a b)=U_(a)V(b)
   Q = inter.big_(E_(a b) in SS){bra(v) in C^(q^n) : E_(a
   b)bra(v)=bra(v)}
   $
-]
+]<definition7>
 
 == Hermitian and Trace-Hermitian Self-Orthogonal Codes
 
 - Let $x=a+delta b, y=c+delta d in FF_(q^2)^n$, and let $tr:F_(q^2)
-  -> FF_q$ be the trace of $FF_(q^2)$ over $FF_q$. #pause
+  -> FF_q$ be the trace of $FF_(q^2)$ over $FF_q$.
 
 #definition[
   For $x,y in FF_(q^2)^n$, we define the _Hermitian inner product_ to
-  be: $ x dot_H y = sum_(i)(x_i bar(y_i)) $
-]<definition1>
+  be: $ inner(x,y)_H = sum_(i) x_i bar(y_i) $
+]<definition8>
 
 #definition[
-  For $x,y in FF_(q^2)^n$, we define the _Trace Hermitian inner product_ to
-  be: $ x dot_(T H) y = tr(x dot_H y) $
-]<definition2>
+  For $x,y in FF_(q^2)^n$, we define the _trace Hermitian inner product_ to
+  be: $ inner(x,y)_(tr H) = tr inner(x,y)_H $
+]<definition9>
 
 #pagebreak()
 
-- Recall that the _dual_ of an $[n,k]$-code $Cs$ is defined to be:
-  $ Cs^perp={y in FF_q^n : inner(x,y)=0 " for all " x in Cs} $
-  where $inner(dot, dot)$ is an associated inner product on $FF_q$.
-
-- A code $Cs$ is said to be _self orthogonal_ if
-  $Cs cc Cs^(perp)$.
+#definition[
+A code $Cs$ is said to be _self orthogonal_ if  $Cs cc Cs^(perp)$.
+]<definition10>
 
 #definition[
   Let $Cs$ be an $[n,k]$-code. We define the _Hermitian orthogonal_ code
   of $Cs$ to be:
-  $ Cs^(perp H) = {y in FF_(q^2)^n : x dot_H y=0 " for all " x in Cs} $
+  $ Cs^(perp H) = {y in FF_(q^2)^n : inner(x,y)_H=0 " for all " x in Cs} $
   We define the _Trace-Hermitian orthogonal code_ of $Cs$ to be:
-  $ Cs^(perp T H) = {y in FF_(q^2)^n : x dot_(T H) y=0 " for all " x in Cs} $
-]
+  $ Cs^(perp T H) = {y in FF_(q^2)^n : inner(x,y)_(tr H)=0 " for all " x in Cs} $
+]<definition11>
+
+#pause
 
 - One can obtain Hermitian and Trace-Hermitian self orthogonal codes
   by observing standard linearity and subcode conditions @janwa-piñero-arrieta2022.
-
-#pagebreak()
 
 == Self-Orthogonal Hyperbolic Codes
 
@@ -235,7 +240,7 @@ otimes ... otimes U_(a_n)$, the set: $ BB_n(q) = {E_(a b)=U_(a)V(b)
   Let $V={P_1, P_2, ..., P_n} cc FF_q^m$ and $F$ an $FF_q$-linear
   subspace of polynomials. The _affine variety code_ is defined as:
   $ C(V,F) = {(f(P_1), ..., f(P_n)) : f in F} $
-]<definition4>
+]<definition12>
 
 #pause
 
@@ -243,25 +248,27 @@ otimes ... otimes U_(a_n)$, the set: $ BB_n(q) = {E_(a b)=U_(a)V(b)
   code. These codes are also good candidates for use un public key
   cryptosystems @janwa-moreno1995.
 
-#pagebreak()
+#pause
 
 - We can study properties of algebraic curves and their associated
   algebraic geometry codes by ordering the monomials of the
   representing polynomials.
 
+#pagebreak()
+
 #definition[Cox, Little, & O'Shea @cox-little-oshea1991][
-  Let $I$ be an ideal of $FF_q[x,y]$, and suppose that $prec$ is a
-  monomial ordering on $FF_q[x,y]$. Let $"lt"_(prec)(I)$ the set of
+  Let $I$ be an ideal of $FF_(q)[x,y]$, and suppose that $prec$ is a
+  monomial ordering on $FF_(q)[x,y]$. Let $"lt"_(prec)(I)$ the set of
   all monomials which are the leading term of some $f in I$. Then
   _Normal basis_ for $I$ under $prec$ is: $ Delta_(prec)(I) = {x^i y^j
   : x^i y^j in.not "lt"_(prec)(T)}$
-]
+]<definition13>
 
 #proposition[The Footprint Bound @geil-hoholdt2000][
   Let $V$ be a finite subset of points of $FF_q^2$. Let $I$ be an
-  ideal of $FF_q[x,y]$ such that $f(x_i,y_i)=0$ for all $(x_i,y_i)
+  ideal of $FF_(q)[x,y]$ such that $f(x_i,y_i)=0$ for all $(x_i,y_i)
   in V$. Then $|V| <= |Delta_(prec)(I)|$
-]
+]<definition14>
 
 #pagebreak()
 
@@ -271,12 +278,23 @@ otimes ... otimes U_(a_n)$, the set: $ BB_n(q) = {E_(a b)=U_(a)V(b)
   $ H(delta)={x^i y^j : (i+1)(j+1) <= delta-q, i<n/deg(g), j<deg(g)} $
   We call the $[n=|V|, k=n-|H(delta)|, d >= delta]$-code $C(V, H(delta))^perp$ the
   _Hyperbolic code_.
-]<definition4>
+]<definition15>
+
+#pagebreak()
+
+- One can construct (Hermitian, or trace-Hermitian) self-orthogonal hyperbolic
+  codes using an algorithm @janwa-piñero-arrieta2022.
 
 #pause
 
-- One can construct (Hermitian, or trace-Hermitian)self-orthogonal hyperbolic
-codes using an algorithm.
+- We propose finding an implementation for algorithm 1 of
+  @janwa-piñero-arrieta2022 in the `SAGE` mathematics software.
+
+#pause
+
+- We propose using our implementation to find binary ($q=2$) and
+  quaternary ($q=4$) trace codes from hyperbolic codes. We expand on
+  the results found in @janwa-piñero-arrieta2022.
 
 = Acknowlegements
 
