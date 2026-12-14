@@ -10,34 +10,10 @@
 \usepackage{authblk}
 \usepackage{indentfirst}
 
-\newcommand{\Z}{\mathbb{Z}}
-\newcommand{\F}{\mathbb{F}}
-
-\usepackage{listings}
-\lstdefinestyle{mystyle}{
-    backgroundcolor=\color{backcolour},
-    commentstyle=\color{codegreen},
-    keywordstyle=\color{magenta},
-    numberstyle=\tiny\color{codegray},
-    stringstyle=\color{codepurple},
-    basicstyle=\ttfamily\footnotesize,
-    breakatwhitespace=false,
-    breaklines=true,
-    captionpos=b,
-    keepspaces=true,
-    numbers=left,
-    numbersep=5pt,
-    showspaces=false,
-    showstringspaces=false,
-    showtabs=false,
-    tabsize=2
-}
-\lstset{style=mystyle}
-
 \begin{document}
 
-\subsubsection*{Finding Exceptional Trinomials of Given Degree-Gap
-over $\F_{q^2}$ and Applications to Permutation Polynomials}
+\subsubsection*{Quantum Error-Correction using Stabalizer Codes over
+Small Fields}
 
 \underline{\textit{Alec S. Zabel-Mena}}, Department of Mathematics, University
 of Puerto Rico at R\'io Piedras \\
@@ -47,36 +23,44 @@ Rico at R\'io Piedras
 
 \medskip
 
-A multivariate polynomial is said to be absolutely irreducible
-over a given field $\F$ if it is irreducible over the algebraic
-closure of $\F$. In algebraic geometry, coding theory, and
-cryptography, determining absolute irreducibility for certain
-polynomials is important for solving various problems such
-as: counting rational points, determining error-correction
-capabilities, and determining suitability for use in cryptographic
-systems.
+Quantum computers have been proposed to solve a variety of problems
+which cannot be feasibly solved by classical computers. One area
+significantly impacted by quantum computation is the field of
+cryptography; cryptographic schemes such as RSA, ECDSA, and
+\texttt{ed25519}, etc. are renenred insecure by proposed quantum
+computers and alternative post-quantum cryptographic schemes are
+already being proposed.
 
-One particular class of polynomials of interest in coding theory and
-cryptography are the exceptional polynomials over a finite field. A
-polynomial $f(x) \in \F_q[x]$ (of $\deg \geq 2$) is said to be
-exceptional, provided that no irreducible factor of:
-\begin{equation}\label{eq_1}
-  \Phi_f(X,Y)=\frac{f(X)-f(Y)}{X-Y}
-\end{equation}
-is absolutely irreducible. Exceptional polynomials correspond to exceptional
-permutational polynomials. We define the degree-gap of $\Phi_f(X,Y)$ to
-be the difference between the degrees of the leading form of $\Phi_f(X,Y)$ and
-the next form of $\Phi_f(X,Y)$ of highest degree. Moreover, when $f(x)$ is a
-trinomial with no linear term, then $\Phi_f(X,Y)$ is a generalized trinomial.
-We determine, given a trinomial $f(x)=x^{d}+x^{d-\gamma}+x^{d-2\gamma}$, where
-$\gamma$ is the degree-gap of $\Phi_f(X,Y)$, whether $f(x)$ is an exceptional
-polynomial. We work  over the quadratic extension field $\F_{q^2}$, for various
-values of $q$ and use  computationally efficient absolute irreducibility criteria
-to determine whether $f(x)$  is exceptional, for various degree-gaps of $\Phi_f(X,Y)$.
+Just like classical computers, one requirement for
+feasible quantum computation is to be able to correct errors. This
+is done by the use of quantum error-correcting codes which are just
+linear subspaces of a Hilbert space. Large numbers of errors must be
+corrected in order for a quantum computer to work properly, and
+finding good quantum error-correcting codes is important. There has
+been a recent resurgence of codes from algebraic geometry proposed
+for use in quantum error-correcting codes; these codes were
+previously deemed obsolete after the development of LDPC codes.
+Another set of codes being proposed are Go-Up codes, and
+self-orthogonal codes using various inner products.
+
+We analyze codes called \textit{quantum stabalizer codes}. These
+codes are constructed using a subgroup of an ``error-group''.
+Certain quantum stabalizer codes are also built using the
+\textit{Hermitian inner product} and the \textit{trace Hermitian
+inner product}, which give certain conditions for self-orthogonality
+of the codes. A certain class of stabalizer code we are interested
+are those stabalizer codes constructed from algebraic curves. We
+study the \textit{hyperbolic codes} over $\mathbb{F}_q^m$, and
+determine those which are self-orthogonal under the Hermitian inner
+product (\textit{Hermitian self-orthogonal}) and under the trace
+Hermitian inner product (\textit{trace Hermitian self-orthogonal}).
+We implement an algorithm to find hyperbolic codes which are
+Hermitian self-orthogonal and trace Hermitian self-orthogonal over
+binary ($q=2$) and quaternary fields ($q=4$).
 
 \medskip
 
-Keywords: Exceptional Polynomial, Permutation Polynomial, Absolute Irreducibility,
-Generalized Trinomial, Coding-Theory, Cryptography, Algebraic Geometry, Degree-Gap
+Keywords: Stabalizer code, quantum, Self-Orthogonal, Hermitian,
+Trace-Hermitian, Hyperbolic Codes
 
 \end{document}
