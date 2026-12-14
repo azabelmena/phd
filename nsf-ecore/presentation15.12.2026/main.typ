@@ -31,7 +31,10 @@
   ),
   config-info(
     title: [Quantum Error-Correction using Stabalizer Codes over Small Fields],
-    author: [Alec S. Zabel-Mena],
+    author: [
+      _Alec S. Zabel-Mena_ \
+      Heeralal Janwa, Ph.D.
+    ],
     date: datetime.today().display("[day padding:none] [month repr:long] [year]"),
     institution: [Universidad de Puerto Rico, Río Piedras],
     logo: image("figures/logos/uprrp-logo.png"),
