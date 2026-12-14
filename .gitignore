@@ -1,1 +1,17 @@
+*.DS_Store
+*.aux
+*.bbl
+*.blg
+*.dvi
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
 *.pdf
+*.ps
+*.snm
+*.synctex.gz
+*.toc
+*.txt
+*.sage.py
