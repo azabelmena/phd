@@ -1,0 +1,82 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amsfonts,amsthm,amssymb}
+\usepackage{spectral}
+
+\setlength{\parskip}{10pt}
+\setlength{\parindent}{0pt}
+\usepackage{authblk}
+\usepackage{indentfirst}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\F}{\mathbb{F}}
+
+\usepackage{listings}
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{backcolour},
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,
+    breaklines=true,
+    captionpos=b,
+    keepspaces=true,
+    numbers=left,
+    numbersep=5pt,
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    tabsize=2
+}
+\lstset{style=mystyle}
+
+\begin{document}
+
+\subsubsection*{Finding Exceptional Trinomials of Given Degree-Gap
+over $\F_{q^2}$ and Applications to Permutation Polynomials}
+
+\underline{\textit{Alec S. Zabel-Mena}}, Department of Mathematics, University
+of Puerto Rico at R\'io Piedras \\
+\textit{Carlos A. Agrinsoni}, Department of Mathematics, Purdue University \\
+\textit{Heeralal Janwa}, Department of Mathematics, University of Puerto
+Rico at R\'io Piedras
+
+\medskip
+
+A multivariate polynomial is said to be absolutely irreducible
+over a given field $\F$ if it is irreducible over the algebraic
+closure of $\F$. In algebraic geometry, coding theory, and
+cryptography, determining absolute irreducibility for certain
+polynomials is important for solving various problems such
+as: counting rational points, determining error-correction
+capabilities, and determining suitability for use in cryptographic
+systems.
+
+One particular class of polynomials of interest in coding theory and
+cryptography are the exceptional polynomials over a finite field. A
+polynomial $f(x) \in \F_q[x]$ (of $\deg \geq 2$) is said to be
+exceptional, provided that no irreducible factor of:
+\begin{equation}\label{eq_1}
+  \Phi_f(X,Y)=\frac{f(X)-f(Y)}{X-Y}
+\end{equation}
+is absolutely irreducible. Exceptional polynomials correspond to exceptional
+permutational polynomials. We define the degree-gap of $\Phi_f(X,Y)$ to
+be the difference between the degrees of the leading form of $\Phi_f(X,Y)$ and
+the next form of $\Phi_f(X,Y)$ of highest degree. Moreover, when $f(x)$ is a
+trinomial with no linear term, then $\Phi_f(X,Y)$ is a generalized trinomial.
+We determine, given a trinomial $f(x)=x^{d}+x^{d-\gamma}+x^{d-2\gamma}$, where
+$\gamma$ is the degree-gap of $\Phi_f(X,Y)$, whether $f(x)$ is an exceptional
+polynomial. We work  over the quadratic extension field $\F_{q^2}$, for various
+values of $q$ and use  computationally efficient absolute irreducibility criteria
+to determine whether $f(x)$  is exceptional, for various degree-gaps of $\Phi_f(X,Y)$.
+
+\medskip
+
+Keywords: Exceptional Polynomial, Permutation Polynomial, Absolute Irreducibility,
+Generalized Trinomial, Coding-Theory, Cryptography, Algebraic Geometry, Degree-Gap
+
+\end{document}
