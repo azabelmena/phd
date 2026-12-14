@@ -2,6 +2,9 @@
 #let cc = math.subset.eq
 #let notin = math.in.not
 #let cdot = math.dot.c
+#let oplus = math.plus.o
+#let otimes = math.times.o
+#let bar = math.overline
 #let inv(a) = [$#a^(-1)$]
 #let bra(a) = [$|#a chevron.r$]
 #let ket(a) = [$chevron.l #a|$]
