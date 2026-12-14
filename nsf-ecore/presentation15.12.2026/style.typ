@@ -20,14 +20,4 @@
 
 #set-fancy-radius(10pt)
 
-#set-inherited-levels(1)
-#set-theorion-numbering("1.1")
-
 #set-qed-symbol[#smallcaps(text(font: "Spectral", "qed."))]
-
-#set text( font: "Spectral" )
-#set heading( numbering: "1.1." )
-#show outline.entry: it => link(
-  it.element.location(),
-  it.indented( it.prefix(), it.body() )
-)
