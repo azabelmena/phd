@@ -5,8 +5,6 @@
 #import cosmos.fancy : *
 #show: show-theorion
 
-#import "@preview/czbloch:0.1.0"
-
 #import "lib.typ": *
 
 #include( "style.typ" )
@@ -124,17 +122,8 @@
 #pagebreak()
 
 #figure(
-  caption: [A $q$-bit (red arrow) represented as Quantum statespace in $CC^n$],
-  czbloch.bloch(
-    length: 1.5in,
-    radius: 1.5,
-    phi: 45deg,
-    theta: 45deg,
-    show-axis: true,
-    sphere-style: "circle",
-    angle-labels: false,
-    state-color: rgb("#ea233a")
-  )
+  caption: [(_The Bloch Sphere_) A $q$-bit represented as Quantum statespace in $CC^n$],
+  image( "figures/qbit.svg" )
 )<figure1>
 
 == Coding Theory Background
