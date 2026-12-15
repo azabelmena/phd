@@ -32,7 +32,7 @@
   config-info(
     title: [Quantum Error-Correction using Stabalizer Codes over Small Fields],
     author: [
-      _Alec S. Zabel-Mena_ \
+      _Alec S. Zabel-Mena_,
       Heeralal Janwa, Ph.D.
     ],
     date: datetime.today().display("[day padding:none] [month repr:long] [year]"),
@@ -225,7 +225,8 @@ is a good error-basis for $CC^(q^n)$.
   define:
   $
     x ast_alpha y =
-    tr((inner(x,y^q)-inner(x^q,y))/(alpha^2q)-alpha^2)
+    tr((inner(x,y^q)-inner(x^q,y))/(alpha^(2q)-alpha^2)) =
+    tr(inner(b,c)-inner(a,d))
   $
 
   #theorem[Janwa, Piñero, & Arrieta @janwa-piñero-arrieta2022][
