@@ -11,7 +11,7 @@
 
 #set-inherited-levels(0)
 #set-theorion-numbering("1.")
-#set text( size: 10pt, font: "Spectral" )
+#set text( font: "Spectral" )
 
 #show outline.entry: it => link(
   it.element.location(),
