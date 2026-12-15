@@ -1,30 +1,33 @@
 \documentclass[12pt]{article}
 \usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage[english]{babel}
-\usepackage{amsmath,amsfonts,amsthm,amssymb}
-\usepackage{spectral}
-
-\setlength{\parskip}{10pt}
-\setlength{\parindent}{0pt}
-\usepackage{authblk}
-\usepackage{indentfirst}
+\usepackage[verbose,tmargin=1in,bmargin=1in,lmargin=1in,rmargin=1in]{geometry}
+\usepackage{dsfont}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{esint}
+\usepackage{bm}
+\usepackage{textcomp}
+\usepackage{pifont}
+\usepackage{hyperref}
+\hypersetup{pdfauthor={},pdftitle={},pdfsubject={},pdfkeywords={}}
+\parskip=.5cm
+\parindent=0cm
+\newcount\sidimshippedpages
+\sidimshippedpages=0
+\AddToHook{shipout/after}{\global\advance\sidimshippedpages by 1}
 
 \begin{document}
+\pagestyle{empty}
 
-\subsubsection*{Quantum Error-Correction using Stabalizer Codes over
-Small Fields}
+\typeout{SIDIM-PAGES-BEGIN|abstract|\the\sidimshippedpages}
+{\bf\large Quantum Error-Correction using Stabalizer Codes over Small Fields}
 
-\underline{\textit{Alec S. Zabel-Mena}}, Department of Mathematics, University
-of Puerto Rico at R\'io Piedras \\
-\textit{Fernando Pi\~nero}, Department of Mathematics, University of Puerto
-Rico at Ponce \\
-\textit{Eddie Arrieta Arrieta}, Department of Mathematics, University of Puerto
-Rico at Bayam\'on \\
-\textit{Heeralal Janwa}, Department of Mathematics, University of Puerto
-Rico at R\'io Piedras
-
-\medskip
+\underline{\emph{Alec S. Zabel-Mena}}, University of Puerto Rico, Río Piedras.\\
+\emph{Fernando Piñero González}, Universtiy of Puerto Rico, Ponce.\\
+\emph{Eddie Arrieta Arrieta}, University of Puerto Rico, Bayamón.\\
+\emph{Heeralal Janwa}, University of Puerto Rico, Río Piedras.\\
 
 Quantum computers have been proposed to solve a variety of problems
 which cannot be feasibly solved by classical computers. One area
@@ -55,9 +58,14 @@ self-orthogonal under the Hermitian inner product (\textit{Hermitian
 self-orthogonal}) and under the trace Hermitian inner product
 (\textit{trace Hermitian self-orthogonal}).
 
-\medskip
+\noindent {\bf Acknowledgments}: {Alec S. Zabel-Mena's work is supported by the NSF EPSCoR grant: RII E-Core:
+Research Infrastructure for AI-based Sustainable STEM Technologies in Puerto Rico
+(award no. 2539413), PI: Vidya Manian, Ph.D. and Co-PI: Heeralal Janwa, Ph.D.
 
-Keywords: Stabalizer code, quantum, Self-Orthogonal, Hermitian,
-Trace-Hermitian, Hyperbolic Codes
+We thank Dr. Fernando Piñero and Dr. Eddie Arrieta for guiding in the research. We thank Dr. Heeralal Janwa for posing the problem for research.\par}
 
+\noindent {\bf Keywords}: Stabalizer code; Quantum; Self-Orthogonal; Hermitian; Trace-Hermitian; Hyperbolic Codes.
+
+\clearpage
+\typeout{SIDIM-PAGES-END|\the\sidimshippedpages}
 \end{document}
