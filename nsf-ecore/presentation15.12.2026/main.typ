@@ -32,7 +32,7 @@
   config-info(
     title: [Quantum Error-Correction using Stabalizer Codes over Small Fields],
     author: [
-      _Alec S. Zabel-Mena_,
+      _Alec S. Zabel-Mena_ &
       Heeralal Janwa, Ph.D.
     ],
     date: datetime.today().display("[day padding:none] [month repr:long] [year]"),
