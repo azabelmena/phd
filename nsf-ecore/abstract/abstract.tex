@@ -22,7 +22,10 @@
 \pagestyle{empty}
 
 \typeout{SIDIM-PAGES-BEGIN|abstract|\the\sidimshippedpages}
-{\bf\large Quantum Error-Correction using Stabalizer Codes over Small Fields}
+{\bf\large
+  Some Results on Stabilizer Codes for Quantum Error-Correction Over
+  Small Fields From AG Curves
+}
 
 \underline{\emph{Alec S. Zabel-Mena}}, University of Puerto Rico, Río Piedras.\\
 \emph{Fernando Piñero González}, Universtiy of Puerto Rico, Ponce.\\
@@ -30,33 +33,32 @@
 \emph{Heeralal Janwa}, University of Puerto Rico, Río Piedras.\\
 
 Quantum computers have been proposed to solve a variety of problems
-which cannot be feasibly solved by classical computers. One area
-significantly impacted by quantum computation is the field of
-cryptography; cryptographic schemes such as RSA, ECDSA, and
-\texttt{ed25519}, etc. are renenred insecure by proposed quantum
-computers and alternative post-quantum cryptographic schemes are
-already being proposed.
-
-Just like classical computers, one requirement for feasible quantum
+which cannot be feasibly solved by classical computers.
+Cryptographic schemes such as RSA, ECDSA, and \texttt{ed25519}, etc.
+are renenred insecure by proposed quantum computers and alternative
+post-quantum cryptographic schemes are already being used. Just like
+classical computers, one requirement for feasible quantum
 computation is to be able to correct errors. This is done by the use
 of quantum error-correcting codes. Large numbers of errors must be
 corrected in order for a quantum computer to work properly, and
-finding good quantum error-correcting codes is important. There has
-been a recent resurgence of codes from algebraic geometry proposed
-for use in quantum error-correcting codes; these codes were
-previously deemed obsolete after the development of LDPC codes.
-Another set of codes being proposed are Go-Up codes, and
-self-orthogonal codes using various inner products.
-
-We analyze codes called \textit{quantum stabalizer codes}. Quantum
+finding good quantum error-correcting codes is important. Good codes
+being proposed are algebraic geometry codes,Go-Up codes, and
+self-orthogonal codes. We analyze codes called \textit{quantum stabalizer codes}. Quantum
 stabalizer codes can be built using the \textit{Hermitian inner
 product} and the \textit{trace Hermitian inner product}. A certain
 class of stabalizer code we are interested are those stabalizer
-codes constructed from algebraic curves. We study the
-\textit{hyperbolic codes} and determine those which are
+codes constructed from algebraic curves. We present computational
+results on \textit{hyperbolic codes} and determine those which are
 self-orthogonal under the Hermitian inner product (\textit{Hermitian
 self-orthogonal}) and under the trace Hermitian inner product
-(\textit{trace Hermitian self-orthogonal}).
+(\textit{trace Hermitian self-orthogonal}). Janwa, Pi\~nero, and
+Arrieta (2025) presented theoretical and algorithmic resuults and
+gave an explicit construction of stabilizer codes from some AG
+curves in \cite{janwa-piñero-arrieta2025}. Here, extensive tables of
+such codes over small fields are given, for applications and to
+determine their minimum distance and dimension using our previously
+published algorithms for computing the parameters of subfield
+subcodes and trace codes.
 
 \noindent {\bf Acknowledgments}: {Alec S. Zabel-Mena's work is supported by the NSF EPSCoR grant: RII E-Core:
 Research Infrastructure for AI-based Sustainable STEM Technologies in Puerto Rico
@@ -66,6 +68,16 @@ We thank Dr. Fernando Piñero and Dr. Eddie Arrieta for guiding in the research.
 
 \noindent {\bf Keywords}: Stabalizer code; Quantum; Self-Orthogonal; Hermitian; Trace-Hermitian; Hyperbolic Codes.
 
+\begin{thebibliography}{1}
+
+\bibitem{janwa-piñero-arrieta2025}
+H.~Janwa, F.~Piñero, and E.~Arrieta.
+\newblock Stabilizer codes for quantum error-correction over small fields from ag codes.
+\newblock 2025.
+
+\end{thebibliography}
+
 \clearpage
 \typeout{SIDIM-PAGES-END|\the\sidimshippedpages}
+
 \end{document}
